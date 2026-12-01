@@ -7,6 +7,7 @@
 #include "bn_sprite_items_pale_tongue.h"
 #include "bn_sprite_items_pale_finger.h"
 #include "bn_sprite_items_snakes.h"
+#include "bn_sprite_items_bat.h"
 
 #include "bn_sprite_items_cow.h"
 #include "bn_sprite_items_fox.h"

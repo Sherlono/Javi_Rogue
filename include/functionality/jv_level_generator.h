@@ -159,6 +159,11 @@ private:
                             enemies_ref.push_back(new jv::Enemy(Actor_data::Id::Snakes, v_walkBlocks[i]));
                             v_walkBlocks.erase(v_walkBlocks.begin() + i);
                         }
+                    }else if(rand < 24){
+                        if(player_cell != enemy_cell){
+                            enemies_ref.push_back(new jv::Enemy(Actor_data::Id::Bat, v_walkBlocks[i]));
+                            v_walkBlocks.erase(v_walkBlocks.begin() + i);
+                        }
                     }/*else if(rand < 24 && !Global::tree_has_value()){
                         Global::create_tree(v_walkBlocks[i]);
                         v_walkBlocks.erase(v_walkBlocks.begin() + i);

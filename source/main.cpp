@@ -16,12 +16,15 @@ int main()
     
     #if !DEV_ENABLED
     jv::Scenes::IntroScene();
-    jv::Scenes::IntroMovie::Start();
+    jv::Scenes::IntroMovie_1::Start();
     #endif
 
     while(true){
         switch(jv::Scenes::StartScene(randomizer)){
             case jv::Scenes::Tag::Main:{
+                #if !DEV_ENABLED
+                jv::Scenes::IntroMovie_2::Start();
+                #endif
                 jv::Scenes::MainGame::Start(randomizer);
                 break;
             }
@@ -40,7 +43,7 @@ int main()
                 break;
             }
             case jv::Scenes::Tag::Restart:{
-                jv::Scenes::IntroMovie::Start();
+                jv::Scenes::IntroMovie_1::Start();
                 break;
             }
             #endif

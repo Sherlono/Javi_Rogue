@@ -6,7 +6,7 @@
 #include "jv_actors_fwd.h"
 
 namespace jv::Actor_data{
-    enum Id {Player, Bad_Cat, Pale_Tongue, Pale_Finger, Snakes, Cow, Fox, Tree};
+    enum Id {Player, Bad_Cat, Pale_Tongue, Pale_Finger, Snakes, Bat, Cow, Fox, Tree};
 
     struct graphics_data{
         constexpr graphics_data(const uint8_t w_f, const bn::sprite_item& sprt_i_ref): wait_frames(w_f), sprite_item_ref(sprt_i_ref) {}
@@ -21,6 +21,7 @@ namespace jv::Actor_data{
         graphics_data( 4, bn::sprite_items::pale_tongue),
         graphics_data(10, bn::sprite_items::pale_finger),
         graphics_data(10, bn::sprite_items::snakes),
+        graphics_data( 4, bn::sprite_items::bat),
         graphics_data(10, bn::sprite_items::cow),
         graphics_data(10, bn::sprite_items::fox),
         graphics_data(10, bn::sprite_items::tree)
@@ -48,6 +49,7 @@ namespace jv::Actor_data{
         meta_data( 8, 0,46,20,60,{16, 16},{16, 16}),  // pale tongue
         meta_data(24, 0,70,40,76,{32, 58},{16, 16}),  // pale finger
         meta_data(-2, 1,46,18,60,{16, 16},{12, 32}),  // snakes
+        meta_data( 8, 0,46,18,60,{16, 16},{16, 16}),  // bat
         meta_data( 8, 1, 1, 1, 1,{16, 16},{20, 20}),  // cow
         meta_data( 8, 0, 1, 1, 1,{16, 16},{20, 20}),  // fox
         meta_data( 8, 0, 1, 1, 1,{30, 30},{16, 16})   // tree

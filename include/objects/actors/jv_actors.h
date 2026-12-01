@@ -141,7 +141,8 @@ namespace Actor_data{
         Actor::basic_stats{1, 1, 3, bn::fixed(1.1)},    // bad cat
         Actor::basic_stats{2, 1, 5, bn::fixed(0.5)},    // pale tongue
         Actor::basic_stats{2, 1, 5, bn::fixed(0.5)},    // pale finger
-        Actor::basic_stats{1, 1, 3, bn::fixed(1.1)}     // snakes
+        Actor::basic_stats{1, 1, 3, bn::fixed(1.1)},    // snakes
+        Actor::basic_stats(1, 1, 3, bn::fixed(1.1)),    // bat
     };
 }
 

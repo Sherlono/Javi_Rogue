@@ -12,7 +12,7 @@
 namespace jv{
 bool Global::_cam_moved = false;
 bool Global::autoCamControl = true;
-uint8_t Global::environment_id = Environments::Fortress;
+uint8_t Global::environment_id = INITIAL_ENV;
 bn::point Global::_cam_position = {0, 0}, Global::_prev_cam_pos = {0, 0};
 bn::fixed_point Global::_cam_target;
 
@@ -35,7 +35,7 @@ void Global::reset(){
     _cam = nullptr;
     _tiled_bg = nullptr;
 
-    environment_id = Environments::Fortress;
+    environment_id = INITIAL_ENV;
     autoCamControl = true;
     _cam_moved = false;
     _cam_position = {0, 0};
